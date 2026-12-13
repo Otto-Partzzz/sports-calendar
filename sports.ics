@@ -6,160 +6,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:NHL: New York Islanders at Detroit Red Wings
-DTSTART:20261122T000000Z
-DTEND:20261122T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892762@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: New York Islanders at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Vancouver Canucks at Detroit Red Wings
-DTSTART:20261126T003000Z
-DTEND:20261126T033000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892789@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Vancouver Canucks at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Detroit Red Wings at Columbus Blue Jackets
-DTSTART:20261127T200000Z
-DTEND:20261127T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892802@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Nationwide Arena\,
-  Columbus\, OH
-LOCATION:Nationwide Arena\, Columbus\, OH
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Detroit Red Wings at Columbus Blue Jackets
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Nashville Predators at Detroit Red Wings
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892812@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Nashville Predators at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Calgary Flames at Detroit Red Wings
-DTSTART:20261202T000000Z
-DTEND:20261202T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892831@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Calgary Flames at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Colorado Avalanche at Detroit Red Wings
-DTSTART:20261204T000000Z
-DTEND:20261204T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892845@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Colorado Avalanche at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Detroit Red Wings at Boston Bruins
-DTSTART:20261205T180000Z
-DTEND:20261205T210000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892859@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: TD Garden\, Boston
- \, MA
-LOCATION:TD Garden\, Boston\, MA
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Detroit Red Wings at Boston Bruins
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Detroit Red Wings at New Jersey Devils
-DTSTART:20261210T000000Z
-DTEND:20261210T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892891@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: TNT\nVenue: Prudential Center\, 
- Newark\, NJ
-LOCATION:Prudential Center\, Newark\, NJ
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Detroit Red Wings at New Jersey Devils
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: New York Rangers at Detroit Red Wings
-DTSTART:20261212T000000Z
-DTEND:20261212T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892905@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: MSG\nVenue: Little Caesars Arena
- \, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: New York Rangers at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NHL: Florida Panthers at Detroit Red Wings
-DTSTART:20261213T000000Z
-DTEND:20261213T030000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401892916@github-actions
-DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
- na\, Detroit\, MI
-LOCATION:Little Caesars Arena\, Detroit\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Florida Panthers at Detroit Red Wings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NHL: Los Angeles Kings at Detroit Red Wings
 DTSTART:20261216T003000Z
 DTEND:20261216T033000Z
-DTSTAMP:20261121T091338Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401892933@github-actions
 DESCRIPTION:Watch: Detroit Red Wings\nTV: Disney+\nVenue: Little Caesars A
  rena\, Detroit\, MI
@@ -174,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:NHL: Detroit Red Wings at Washington Capitals
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
-DTSTAMP:20261121T091338Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401892950@github-actions
 DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Capital One Arena\
  , Washington\, DC
@@ -189,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:NHL: Detroit Red Wings at Philadelphia Flyers
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
-DTSTAMP:20261121T091338Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401892956@github-actions
 DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Xfinity Mobile Are
  na\, Philadelphia\, PA
@@ -204,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:NHL: Tampa Bay Lightning at Detroit Red Wings
 DTSTART:20261220T220000Z
 DTEND:20261221T010000Z
-DTSTAMP:20261121T091338Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401892971@github-actions
 DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
  na\, Detroit\, MI
@@ -216,746 +66,911 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: LASK Linz at Bodo/Glimt
-DTSTART:20261124T174500Z
-DTEND:20261124T204500Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915380@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Aspmyra S
- tadion\, Bodø/Glimt
-LOCATION:Aspmyra Stadion\, Bodø/Glimt
+SUMMARY:NHL: Toronto Maple Leafs at Detroit Red Wings
+DTSTART:20261223T000000Z
+DTEND:20261223T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401892988@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
+ na\, Detroit\, MI
+LOCATION:Little Caesars Arena\, Detroit\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: LASK Linz at Bodo/Glimt
+DESCRIPTION:Starting soon: Toronto Maple Leafs at Detroit Red Wings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Aston Villa at Galatasaray
-DTSTART:20261124T174500Z
-DTEND:20261124T204500Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915300@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: RAMS Park
- \, Istanbul
-LOCATION:RAMS Park\, Istanbul
+SUMMARY:NHL: Detroit Red Wings at Nashville Predators
+DTSTART:20261227T000000Z
+DTEND:20261227T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893000@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Bridgestone Arena\
+ , Nashville\, TN
+LOCATION:Bridgestone Arena\, Nashville\, TN
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Aston Villa at Galatasaray
+DESCRIPTION:Starting soon: Detroit Red Wings at Nashville Predators
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Borussia Dortmund at Arsenal
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915295@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Emirates 
- Stadium\, London
-LOCATION:Emirates Stadium\, London
+SUMMARY:NHL: Detroit Red Wings at Buffalo Sabres
+DTSTART:20261229T000000Z
+DTEND:20261229T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893013@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: KeyBank Center\, B
+ uffalo\, NY
+LOCATION:KeyBank Center\, Buffalo\, NY
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Borussia Dortmund at Arsenal
+DESCRIPTION:Starting soon: Detroit Red Wings at Buffalo Sabres
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: AEK Athens at Como
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915296@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Giuseppe 
- Sinigaglia\, Como
-LOCATION:Giuseppe Sinigaglia\, Como
+SUMMARY:NHL: Detroit Red Wings at New York Rangers
+DTSTART:20261230T000000Z
+DTEND:20261230T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893022@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Madison Square Gar
+ den\, New York\, NY
+LOCATION:Madison Square Garden\, New York\, NY
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: AEK Athens at Como
+DESCRIPTION:Starting soon: Detroit Red Wings at New York Rangers
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: FC Porto at Feyenoord Rotterdam
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915294@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: De Kuip\,
-  Rotterdam
-LOCATION:De Kuip\, Rotterdam
+SUMMARY:NHL: Carolina Hurricanes at Detroit Red Wings
+DTSTART:20261231T190000Z
+DTEND:20261231T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893036@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: ESPN+\nVenue: Little Caesars Are
+ na\, Detroit\, MI
+LOCATION:Little Caesars Arena\, Detroit\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: FC Porto at Feyenoord Rotterdam
+DESCRIPTION:Starting soon: Carolina Hurricanes at Detroit Red Wings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Napoli at Manchester City
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915379@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Etihad St
- adium\, Manchester
-LOCATION:Etihad Stadium\, Manchester
+SUMMARY:NHL: Edmonton Oilers at Detroit Red Wings
+DTSTART:20270102T203000Z
+DTEND:20270102T233000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893047@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: DSN\nVenue: Little Caesars Arena
+ \, Detroit\, MI
+LOCATION:Little Caesars Arena\, Detroit\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Napoli at Manchester City
+DESCRIPTION:Starting soon: Edmonton Oilers at Detroit Red Wings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Lens at RB Leipzig
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915299@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Red Bull 
- Arena\, Leipzig
-LOCATION:Red Bull Arena\, Leipzig
+SUMMARY:NHL: Detroit Red Wings at Dallas Stars
+DTSTART:20270105T010000Z
+DTEND:20270105T040000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893069@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: DSN\nVenue: American Airlines Ce
+ nter\, Dallas\, TX
+LOCATION:American Airlines Center\, Dallas\, TX
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Lens at RB Leipzig
+DESCRIPTION:Starting soon: Detroit Red Wings at Dallas Stars
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: PSV Eindhoven at Real Madrid
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915298@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Santiago 
- Bernabéu\, Madrid
-LOCATION:Santiago Bernabéu\, Madrid
+SUMMARY:NHL: Utah Mammoth at Detroit Red Wings
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893086@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: Utah 16\nVenue: Little Caesars A
+ rena\, Detroit\, MI
+LOCATION:Little Caesars Arena\, Detroit\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: PSV Eindhoven at Real Madrid
+DESCRIPTION:Starting soon: Utah Mammoth at Detroit Red Wings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Real Betis at Slovan Bratislava
-DTSTART:20261124T200000Z
-DTEND:20261124T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915297@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Národny 
- Futbalovy Stadión\, Bratislava
-LOCATION:Národny Futbalovy Stadión\, Bratislava
+SUMMARY:NHL: Boston Bruins at Detroit Red Wings
+DTSTART:20270110T000000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401893107@github-actions
+DESCRIPTION:Watch: Detroit Red Wings\nTV: DSN\nVenue: Little Caesars Arena
+ \, Detroit\, MI
+LOCATION:Little Caesars Arena\, Detroit\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Real Betis at Slovan Bratislava
+DESCRIPTION:Starting soon: Boston Bruins at Detroit Red Wings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Barcelona at Sabah FK
-DTSTART:20261125T174500Z
-DTEND:20261125T204500Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915378@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Baku Olym
- pic Stadium\, Baku
-LOCATION:Baku Olympic Stadium\, Baku
+SUMMARY:NCAA Hockey: Western Michigan Broncos at Michigan Tech Huskies
+DTSTART:20261229T203000Z
+DTEND:20261229T233000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401922268@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Van Andel Arena\, 
+ Grand Rapids\, MI
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Barcelona at Sabah FK
+DESCRIPTION:Starting soon: Western Michigan Broncos at Michigan Tech Huski
+ es
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Villarreal at Slavia Prague
-DTSTART:20261125T174500Z
-DTEND:20261125T204500Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915293@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Fortuna A
- rena\, Prague
-LOCATION:Fortuna Arena\, Prague
+SUMMARY:NCAA Hockey: Michigan Tech Huskies at Augustana (SD) Vikings
+DTSTART:20270109T010700Z
+DTEND:20270109T040700Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401904535@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Midco Arena\, Siou
+ x Falls\, SD
+LOCATION:Midco Arena\, Sioux Falls\, SD
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Villarreal at Slavia Prague
+DESCRIPTION:Starting soon: Michigan Tech Huskies at Augustana (SD) Vikings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Viking FK at Atlético Madrid
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915291@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Riyadh Ai
- r Metropolitano\, Madrid
-LOCATION:Riyadh Air Metropolitano\, Madrid
+SUMMARY:NCAA Hockey: Michigan Tech Huskies at Augustana (SD) Vikings
+DTSTART:20270110T000700Z
+DTEND:20270110T030700Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401904536@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Midco Arena\, Siou
+ x Falls\, SD
+LOCATION:Midco Arena\, Sioux Falls\, SD
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Viking FK at Atlético Madrid
+DESCRIPTION:Starting soon: Michigan Tech Huskies at Augustana (SD) Vikings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UEFA CL: Liverpool at Club Brugge
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091338Z
-UID:sportsbot-401915292@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Jan Breyd
- el Stadium\, Brugge
-LOCATION:Jan Breydel Stadium\, Brugge
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Liverpool at Club Brugge
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: VfB Stuttgart at Internazionale
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915376@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: San Siro\
- , Milano
-LOCATION:San Siro\, Milano
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: VfB Stuttgart at Internazionale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Bayern Munich at Lille
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915377@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Decathlon
-  Arena - Stade Pierre-Mauroy\, Lille
-LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, Lille
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Bayern Munich at Lille
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: AS Roma at Paris Saint-Germain
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915374@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Parc des 
- Princes\, Paris
-LOCATION:Parc des Princes\, Paris
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: AS Roma at Paris Saint-Germain
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Fenerbahce at Shakhtar Donetsk
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915375@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Stamford 
- Bridge\, London
-LOCATION:Stamford Bridge\, London
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Fenerbahce at Shakhtar Donetsk
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Manchester United at Sporting CP
-DTSTART:20261125T200000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915373@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Estádio 
- José Alvalade\, Lisbon
-LOCATION:Estádio José Alvalade\, Lisbon
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Manchester United at Sporting CP
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Feyenoord Rotterdam at Viking FK
-DTSTART:20261208T174500Z
-DTEND:20261208T204500Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915290@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Viking St
- adion\, Stavanger
-LOCATION:Viking Stadion\, Stavanger
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Feyenoord Rotterdam at Viking FK
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Sabah FK at Villarreal
-DTSTART:20261208T174500Z
-DTEND:20261208T204500Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915372@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Estadio d
- e la Cerámica\, Villarreal
-LOCATION:Estadio de la Cerámica\, Villarreal
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Sabah FK at Villarreal
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Galatasaray at AEK Athens
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915289@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: OPAP Aren
- a\, Athens
-LOCATION:OPAP Arena\, Athens
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Galatasaray at AEK Athens
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Sporting CP at AS Roma
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915288@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Olimpico\
- , Roma
-LOCATION:Olimpico\, Roma
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Sporting CP at AS Roma
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Paris Saint-Germain at Aston Villa
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915286@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Villa Par
- k\, Birmingham
-LOCATION:Villa Park\, Birmingham
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Paris Saint-Germain at Aston Villa
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Manchester City at Barcelona
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915285@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Spotify C
- amp Nou\, Barcelona
-LOCATION:Spotify Camp Nou\, Barcelona
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Manchester City at Barcelona
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Slavia Prague at Bayern Munich
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915284@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Allianz A
- rena\, München
-LOCATION:Allianz Arena\, München
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Slavia Prague at Bayern Munich
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: RB Leipzig at Manchester United
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915371@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Old Traff
- ord\, Manchester
-LOCATION:Old Trafford\, Manchester
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: RB Leipzig at Manchester United
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Club Brugge at Napoli
-DTSTART:20261208T200000Z
-DTEND:20261208T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915287@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Stadio Di
- ego Armando Maradona\, Napoli
-LOCATION:Stadio Diego Armando Maradona\, Napoli
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Club Brugge at Napoli
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Como at Real Betis
-DTSTART:20261209T174500Z
-DTEND:20261209T204500Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915283@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Estadio L
- a Cartuja\, Sevilla
-LOCATION:Estadio La Cartuja\, Sevilla
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Como at Real Betis
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Shakhtar Donetsk at Slovan Bratislava
-DTSTART:20261209T174500Z
-DTEND:20261209T204500Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915282@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Národny 
- Futbalovy Stadión\, Bratislava
-LOCATION:Národny Futbalovy Stadión\, Bratislava
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Shakhtar Donetsk at Slovan Bratislava
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Real Madrid at Arsenal
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915367@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Emirates 
- Stadium\, London
-LOCATION:Emirates Stadium\, London
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Real Madrid at Arsenal
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Internazionale at Borussia Dortmund
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915368@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Signal Id
- una Park\, Aue
-LOCATION:Signal Iduna Park\, Aue
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Internazionale at Borussia Dortmund
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Fenerbahce at LASK Linz
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915281@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Raiffeise
- n Arena (Linz)\, Linz
-LOCATION:Raiffeisen Arena (Linz)\, Linz
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Fenerbahce at LASK Linz
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Bodo/Glimt at Lens
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915370@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Stade Bol
- laert-Delelis\, Lens
-LOCATION:Stade Bollaert-Delelis\, Lens
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Bodo/Glimt at Lens
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: FC Porto at Liverpool
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915369@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Anfield\,
-  Liverpool
-LOCATION:Anfield\, Liverpool
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: FC Porto at Liverpool
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Atlético Madrid at PSV Eindhoven
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915366@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: Philips S
- tadion\, Eindhoven
-LOCATION:Philips Stadion\, Eindhoven
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Atlético Madrid at PSV Eindhoven
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEFA CL: Lille at VfB Stuttgart
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401915365@github-actions
-DESCRIPTION:Watch: UEFA Champions League\nTV: Paramount+\nVenue: MHPArena\
- , Stuttgart
-LOCATION:MHPArena\, Stuttgart
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Lille at VfB Stuttgart
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCAA Hockey: Michigan Tech Huskies at Minnesota State Mavericks
-DTSTART:20261122T000700Z
-DTEND:20261122T030700Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401904648@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nTV: Midco Sports Net\nVen
- ue: Mayo Clinic Health System Event Center\, Mankato\, MN
-LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech Huskies at Minnesota State Maveri
- cks
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCAA Hockey: Michigan Tech Huskies at Northern Michigan Wildcats
-DTSTART:20261205T000700Z
-DTEND:20261205T030700Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401904649@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Berry Events Cente
- r\, Marquette\, MI
-LOCATION:Berry Events Center\, Marquette\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech Huskies at Northern Michigan Wild
- cats
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCAA Hockey: Northern Michigan Wildcats at Michigan Tech Huskies
-DTSTART:20261205T230700Z
-DTEND:20261206T020700Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401904650@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: MacInnes Student I
- ce Arena\, Houghton\, MI
-LOCATION:MacInnes Student Ice Arena\, Houghton\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Northern Michigan Wildcats at Michigan Tech Hus
- kies
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCAA Hockey: Michigan Tech Huskies at Bemidji State Beavers
-DTSTART:20261212T010700Z
-DTEND:20261212T040700Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401904564@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Sanford Center\, B
- emidji\, MN
-LOCATION:Sanford Center\, Bemidji\, MN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech Huskies at Bemidji State Beavers
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCAA Hockey: Michigan Tech Huskies at Bemidji State Beavers
-DTSTART:20261213T000700Z
-DTEND:20261213T030700Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401904565@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Hockey\nVenue: Sanford Center\, B
- emidji\, MN
-LOCATION:Sanford Center\, Bemidji\, MN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech Huskies at Bemidji State Beavers
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Prairie View A&M Panthers at South Carolina State Bull
+ dogs
 DTSTART:20261212T170000Z
 DTEND:20261212T200000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874421@github-actions
 DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Mercedes-Benz
   Stadium\, Atlanta\, GA
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Prairie View A&M Panthers at South Carolina Sta
+ te Bulldogs
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Kennesaw State Owls at Tulsa Golden Hurricane
 DTSTART:20261215T223000Z
 DTEND:20261216T013000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874403@github-actions
 DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Cramton Bowl
  \, Montgomery\, AL
 LOCATION:Cramton Bowl\, Montgomery\, AL
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Kennesaw State Owls at Tulsa Golden Hurricane
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Buffalo Bulls at North Texas Mean Green
 DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874404@github-actions
 DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Ford Center 
  At The Star\, Frisco\, TX
 LOCATION:Ford Center At The Star\, Frisco\, TX
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Buffalo Bulls at North Texas Mean Green
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
-DTSTART:20261216T050000Z
-DTEND:20261216T080000Z
-DTSTAMP:20261121T091339Z
+SUMMARY:🏆 NCAAF: South Alabama Jaguars at Fresno State Bulldogs
+DTSTART:20261217T003000Z
+DTEND:20261217T033000Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401932016@github-actions
-DESCRIPTION:Watch: College Football Playoff\nVenue: Hiram Bithorn Stadium\
- , San Juan
+DESCRIPTION:Watch: College Football Playoff\nTV: CBSSN\nVenue: Hiram Bitho
+ rn Stadium\, San Juan
 LOCATION:Hiram Bithorn Stadium\, San Juan
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: South Alabama Jaguars at Fresno State Bulldogs
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: UConn Huskies at Florida Atlantic Owls
 DTSTART:20261218T160000Z
 DTEND:20261218T190000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874405@github-actions
 DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Flagler Cred
  it Union Stadium\, Boca Raton\, FL
 LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: UConn Huskies at Florida Atlantic Owls
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Cincinnati Bearcats at Alabama Crimson Tide
 DTSTART:20261218T193000Z
 DTEND:20261218T223000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874406@github-actions
 DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Raymond Jame
  s Stadium\, Tampa\, FL
 LOCATION:Raymond James Stadium\, Tampa\, FL
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Cincinnati Bearcats at Alabama Crimson Tide
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Indiana Hoosiers at BYU Cougars
 DTSTART:20261219T010000Z
 DTEND:20261219T040000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874295@github-actions
-DESCRIPTION:Watch: College Football Playoff\nTV: ESPN
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: LaVell Edwar
+ ds Stadium\, Provo\, UT
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Indiana Hoosiers at BYU Cougars
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Iowa Hawkeyes at Tennessee Volunteers
 DTSTART:20261219T170000Z
 DTEND:20261219T200000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874296@github-actions
-DESCRIPTION:Watch: College Football Playoff\nTV: ABC
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Neyland Stadi
+ um\, Knoxville\, TN
+LOCATION:Neyland Stadium\, Knoxville\, TN
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: TBD at TBD
+DESCRIPTION:Starting soon: Iowa Hawkeyes at Tennessee Volunteers
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏆 NCAAF: TBD at TBD
+SUMMARY:🏆 NCAAF: Boise State Broncos at Texas Longhorns
 DTSTART:20261219T203000Z
 DTEND:20261219T233000Z
-DTSTAMP:20261121T091339Z
+DTSTAMP:20261213T111340Z
 UID:sportsbot-401874297@github-actions
-DESCRIPTION:Watch: College Football Playoff\nTV: TNT
+DESCRIPTION:Watch: College Football Playoff\nTV: TNT\nVenue: DKR-Texas Mem
+ orial Stadium\, Austin\, TX
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Boise State Broncos at Texas Longhorns
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: South Dakota Coyotes at South Dakota State Jackrabbits
+DTSTART:20261219T210000Z
+DTEND:20261220T000000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401935634@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Dana J. Dykho
+ use Stadium\, Brookings\, SD
+LOCATION:Dana J. Dykhouse Stadium\, Brookings\, SD
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: South Dakota Coyotes at South Dakota State Jack
+ rabbits
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Texas Tech Red Raiders at Miami Hurricanes
+DTSTART:20261220T003000Z
+DTEND:20261220T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874298@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: TNT\nVenue: Hard Rock Sta
+ dium\, Miami Gardens\, FL
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Texas Tech Red Raiders at Miami Hurricanes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Stephen F. Austin Lumberjacks at Montana State Bobcats
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401935635@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN2\nVenue: Bobcat Stad
+ ium (MT)\, Bozeman\, MT
+LOCATION:Bobcat Stadium (MT)\, Bozeman\, MT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Stephen F. Austin Lumberjacks at Montana State 
+ Bobcats
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: App State Mountaineers at Middle Tennessee Blue Raider
+ s
+DTSTART:20261221T160000Z
+DTEND:20261221T190000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874407@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Brooks Stadi
+ um (SC)\, Conway\, SC
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: App State Mountaineers at Middle Tennessee Blue
+  Raiders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Western Michigan Broncos at Texas State Bobcats
+DTSTART:20261221T193000Z
+DTEND:20261221T223000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874408@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Albertsons S
+ tadium\, Boise\, ID
+LOCATION:Albertsons Stadium\, Boise\, ID
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Western Michigan Broncos at Texas State Bobcats
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Delaware Blue Hens at Miami (OH) RedHawks
+DTSTART:20261222T183000Z
+DTEND:20261222T213000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874409@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Juan Ramón 
+ Loubriel Stadium\, Bayamon
+LOCATION:Juan Ramón Loubriel Stadium\, Bayamon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Delaware Blue Hens at Miami (OH) RedHawks
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Toledo Rockets at Georgia Southern Eagles
+DTSTART:20261222T220000Z
+DTEND:20261223T010000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874410@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Acrisure Bou
+ nce House\, Orlando\, FL
+LOCATION:Acrisure Bounce House\, Orlando\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Toledo Rockets at Georgia Southern Eagles
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Arizona State Sun Devils at Washington Huskies
+DTSTART:20261223T013000Z
+DTEND:20261223T043000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874411@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Independence
+  Stadium\, Shreveport\, LA
+LOCATION:Independence Stadium\, Shreveport\, LA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Arizona State Sun Devils at Washington Huskies
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Louisiana Ragin' Cajuns at Jacksonville State Gamecock
+ s
+DTSTART:20261223T190000Z
+DTEND:20261223T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874412@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Caesars Supe
+ rdome\, New Orleans\, LA
+LOCATION:Caesars Superdome\, New Orleans\, LA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Louisiana Ragin' Cajuns at Jacksonville State G
+ amecocks
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: UTSA Roadrunners at Air Force Falcons
+DTSTART:20261223T223000Z
+DTEND:20261224T013000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874413@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Amon G. Cart
+ er Stadium\, Fort Worth\, TX
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: UTSA Roadrunners at Air Force Falcons
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Stanford Cardinal at Oregon State Beavers
+DTSTART:20261224T003000Z
+DTEND:20261224T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401915245@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: CW\nVenue: Snapdragon Sta
+ dium\, San Diego\, CA
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Stanford Cardinal at Oregon State Beavers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Liberty Flames at New Mexico Lobos
+DTSTART:20261224T020000Z
+DTEND:20261224T050000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874414@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Ford Center 
+ At The Star\, Frisco\, TX
+LOCATION:Ford Center At The Star\, Frisco\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Liberty Flames at New Mexico Lobos
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Wyoming Cowboys at Tulane Green Wave
+DTSTART:20261224T193000Z
+DTEND:20261224T223000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874415@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: University S
+ tadium (NM)\, Albuquerque\, NM
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Wyoming Cowboys at Tulane Green Wave
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: San Diego State Aztecs at UNLV Rebels
+DTSTART:20261225T000000Z
+DTEND:20261225T030000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874416@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Clarence T.C
+ . Ching Athletics Complex\, Honolulu\, HI
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: San Diego State Aztecs at UNLV Rebels
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Virginia Cavaliers at Northwestern Wildcats
+DTSTART:20261226T170000Z
+DTEND:20261226T200000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874417@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Yankee Stadiu
+ m\, Bronx\, NY
+LOCATION:Yankee Stadium\, Bronx\, NY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Virginia Cavaliers at Northwestern Wildcats
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: James Madison Dukes at Pittsburgh Panthers
+DTSTART:20261226T190000Z
+DTEND:20261226T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874418@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Fenway Park\
+ , Boston\, MA
+LOCATION:Fenway Park\, Boston\, MA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: James Madison Dukes at Pittsburgh Panthers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Illinois Fighting Illini at North Carolina Tar Heels
+DTSTART:20261226T203000Z
+DTEND:20261226T233000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874419@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Bank of Ameri
+ ca Stadium\, Charlotte\, NC
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Illinois Fighting Illini at North Carolina Tar 
+ Heels
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Marshall Thundering Herd at Central Michigan Chippewas
+DTSTART:20261226T223000Z
+DTEND:20261227T013000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874420@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Hancock Whit
+ ney Stadium\, Mobile\, AL
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Marshall Thundering Herd at Central Michigan Ch
+ ippewas
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Minnesota Golden Gophers at UCF Knights
+DTSTART:20261227T003000Z
+DTEND:20261227T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874422@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Mountain Amer
+ ica Stadium\, Tempe\, AZ
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Minnesota Golden Gophers at UCF Knights
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Army Black Knights at Virginia Tech Hokies
+DTSTART:20261228T190000Z
+DTEND:20261228T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874423@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Navy-Marine 
+ Corps Memorial Stadium\, Annapolis\, MD
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Army Black Knights at Virginia Tech Hokies
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Duke Blue Devils at Arizona Wildcats
+DTSTART:20261228T220000Z
+DTEND:20261229T010000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401915453@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: CW\nVenue: Snapdragon Sta
+ dium\, San Diego\, CA
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Duke Blue Devils at Arizona Wildcats
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: East Carolina Pirates at South Carolina Gamecocks
+DTSTART:20261229T190000Z
+DTEND:20261229T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874424@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Protective S
+ tadium\, Birmingham\, AL
+LOCATION:Protective Stadium\, Birmingham\, AL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: East Carolina Pirates at South Carolina Gamecoc
+ ks
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Oklahoma State Cowboys at Clemson Tigers
+DTSTART:20261229T223000Z
+DTEND:20261230T013000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874425@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Camping Worl
+ d Stadium\, Orlando\, FL
+LOCATION:Camping World Stadium\, Orlando\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Oklahoma State Cowboys at Clemson Tigers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Houston Cougars at Oregon Ducks
+DTSTART:20261230T020000Z
+DTEND:20261230T050000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874426@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Alamodome\, 
+ San Antonio\, TX
+LOCATION:Alamodome\, San Antonio\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Houston Cougars at Oregon Ducks
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Louisville Cardinals at Auburn Tigers
+DTSTART:20261230T163000Z
+DTEND:20261230T193000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874427@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: EverBank Sta
+ dium\, Jacksonville\, FL
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Louisville Cardinals at Auburn Tigers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Penn State Nittany Lions at Kentucky Wildcats
+DTSTART:20261230T200000Z
+DTEND:20261230T230000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874428@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Nissan Stadi
+ um\, Nashville\, TN
+LOCATION:Nissan Stadium\, Nashville\, TN
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Penn State Nittany Lions at Kentucky Wildcats
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: TBD at Utah Utes
+DTSTART:20261231T003000Z
+DTEND:20261231T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874299@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: TNT\nVenue: State Farm St
+ adium\, Glendale\, AZ
+LOCATION:State Farm Stadium\, Glendale\, AZ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: TBD at Utah Utes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Florida Gators at Nebraska Cornhuskers
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874429@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Raymond Jame
+ s Stadium\, Tampa\, FL
+LOCATION:Raymond James Stadium\, Tampa\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Florida Gators at Nebraska Cornhuskers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: SMU Mustangs at UCLA Bruins
+DTSTART:20261231T190000Z
+DTEND:20261231T220000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874396@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: CBS\nVenue: Sun Bowl\, El
+  Paso\, TX
+LOCATION:Sun Bowl\, El Paso\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: SMU Mustangs at UCLA Bruins
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: USC Trojans at Ole Miss Rebels
+DTSTART:20261231T204500Z
+DTEND:20261231T234500Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874430@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Allegiant St
+ adium\, Las Vegas\, NV
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: USC Trojans at Ole Miss Rebels
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Baylor Bears at Missouri Tigers
+DTSTART:20270101T003000Z
+DTEND:20270101T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874431@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Reliant Stad
+ ium\, Houston\, TX
+LOCATION:Reliant Stadium\, Houston\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Baylor Bears at Missouri Tigers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: TBD at Notre Dame Fighting Irish
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874320@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: TNT\nVenue: AT&T Stadium\
+ , Arlington\, TX
+LOCATION:AT&T Stadium\, Arlington\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: TBD at Notre Dame Fighting Irish
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: TBD at Georgia Bulldogs
+DTSTART:20270101T210000Z
+DTEND:20270102T000000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874342@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Mercedes-Benz
+  Stadium\, Atlanta\, GA
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: TBD at Georgia Bulldogs
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: TBD at Wake Forest Demon Deacons
+DTSTART:20270102T010000Z
+DTEND:20270102T040000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874321@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ESPN\nVenue: Rose Bowl\, 
+ Pasadena\, CA
+LOCATION:Rose Bowl\, Pasadena\, CA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: TBD at Wake Forest Demon Deacons
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Oklahoma Sooners at Wisconsin Badgers
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874432@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Camping World
+  Stadium\, Orlando\, FL
+LOCATION:Camping World Stadium\, Orlando\, FL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Oklahoma Sooners at Wisconsin Badgers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Memphis Tigers at Louisiana Tech Bulldogs
+DTSTART:20270102T203000Z
+DTEND:20270102T233000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874433@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Gerald J. For
+ d Stadium\, Dallas\, TX
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Memphis Tigers at Louisiana Tech Bulldogs
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Ohio Bobcats at North Dakota State Bison
+DTSTART:20270102T213000Z
+DTEND:20270103T003000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401923399@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: CW\nVenue: Casino Del Sol
+  Stadium\, Tucson\, AZ
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Ohio Bobcats at North Dakota State Bison
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: Iowa State Cyclones at LSU Tigers
+DTSTART:20270103T003000Z
+DTEND:20270103T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874395@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Simmons Bank 
+ Liberty Stadium\, Memphis\, TN
+LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starting soon: Iowa State Cyclones at LSU Tigers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏆 NCAAF: TBD at TBD
+DTSTART:20270115T003000Z
+DTEND:20270115T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874300@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: TNT\nVenue: Hard Rock Sta
+ dium\, Miami Gardens\, FL
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Starting soon: TBD at TBD
@@ -964,11 +979,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏆 NCAAF: TBD at TBD
-DTSTART:20261220T003000Z
-DTEND:20261220T033000Z
-DTSTAMP:20261121T091339Z
-UID:sportsbot-401874298@github-actions
-DESCRIPTION:Watch: College Football Playoff\nTV: TNT
+DTSTART:20270116T003000Z
+DTEND:20270116T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874301@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Caesars Super
+ dome\, New Orleans\, LA
+LOCATION:Caesars Superdome\, New Orleans\, LA
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Starting soon: TBD at TBD
@@ -976,67 +993,17 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MTU_BASKETBALL: Minn. Duluth at Michigan Tech
-DTSTART:20261121T220000Z
-DTEND:20261122T010000Z
-DTSTAMP:20261121T091418Z
-UID:sportsbot-7f21ee1e9b8d0148dd473b27bc22f51a@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
+SUMMARY:🏆 NCAAF: TBD at TBD
+DTSTART:20270126T003000Z
+DTEND:20270126T033000Z
+DTSTAMP:20261213T111340Z
+UID:sportsbot-401874322@github-actions
+DESCRIPTION:Watch: College Football Playoff\nTV: ABC\nVenue: Allegiant Sta
+ dium\, Las Vegas\, NV
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: Minn. Duluth at Michigan Tech
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MTU_BASKETBALL: Marian (WI) at Michigan Tech
-DTSTART:20261125T210000Z
-DTEND:20261126T000000Z
-DTSTAMP:20261121T091418Z
-UID:sportsbot-b6a66ffd9ba1c892e8df270a1706fdae@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Marian (WI) at Michigan Tech
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MTU_BASKETBALL: Winona St. at Michigan Tech
-DTSTART:20261128T190000Z
-DTEND:20261128T220000Z
-DTSTAMP:20261121T091418Z
-UID:sportsbot-25a400d9d4b3722216cf69de7f7ef4e3@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Winona St. at Michigan Tech
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MTU_BASKETBALL: Michigan Tech at Wis.-Parkside
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-DTSTAMP:20261121T091418Z
-UID:sportsbot-c3169133266c612efb43403f874efd9a@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech at Wis.-Parkside
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MTU_BASKETBALL: Michigan Tech at Roosevelt
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
-DTSTAMP:20261121T091418Z
-UID:sportsbot-751258ebb635f004167f70f27b5d0537@github-actions
-DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: Michigan Tech at Roosevelt
+DESCRIPTION:Starting soon: TBD at TBD
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1044,7 +1011,7 @@ BEGIN:VEVENT
 SUMMARY:MTU_BASKETBALL: Michigan Tech at Fla. Southern
 DTSTART:20261219T003000Z
 DTEND:20261219T033000Z
-DTSTAMP:20261121T091418Z
+DTSTAMP:20261213T111408Z
 UID:sportsbot-e9eba735c7b5a31b87ef2290bf2483f0@github-actions
 DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
@@ -1057,7 +1024,7 @@ BEGIN:VEVENT
 SUMMARY:MTU_BASKETBALL: Michigan Tech at Post
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
-DTSTAMP:20261121T091418Z
+DTSTAMP:20261213T111408Z
 UID:sportsbot-bec7f026fe8b806d49a3bdec6bbbe078@github-actions
 DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
@@ -1067,197 +1034,54 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:F1: F1 Las Vegas Grand Prix – FP3
-DTSTART:20261121T003000Z
-DTEND:20261121T013000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-1e157475f4bdd644c1fd7e5ab4399ceb@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Las Vegas Strip Street Circuit\,
-  Las Vegas\, USA
-LOCATION:Las Vegas Strip Street Circuit\, Las Vegas\, USA
+SUMMARY:MTU_BASKETBALL: Michigan Tech at Ferris St.
+DTSTART:20270101T003000Z
+DTEND:20270101T033000Z
+DTSTAMP:20261213T111408Z
+UID:sportsbot-c460d865a8c2c1266bc6b5777280e1cf@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Las Vegas Grand Prix – FP3
+DESCRIPTION:Starting soon: Michigan Tech at Ferris St.
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:F1: F1 Las Vegas Grand Prix – Qualifying
-DTSTART:20261121T040000Z
-DTEND:20261121T050000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-961514278506ef10a84d31d11617cc3f@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Las Vegas Strip Street Circuit\,
-  Las Vegas\, USA
-LOCATION:Las Vegas Strip Street Circuit\, Las Vegas\, USA
+SUMMARY:MTU_BASKETBALL: Michigan Tech at Davenport
+DTSTART:20270102T190000Z
+DTEND:20270102T220000Z
+DTSTAMP:20261213T111408Z
+UID:sportsbot-8ddc39a18770273d424619ad994b7933@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Las Vegas Grand Prix – Qualifying
+DESCRIPTION:Starting soon: Michigan Tech at Davenport
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:F1: F1 Las Vegas Grand Prix – Race
-DTSTART:20261122T040000Z
-DTEND:20261122T060000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-dfa777c731ee87b22dfe89c36f8d16f8@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Las Vegas Strip Street Circuit\,
-  Las Vegas\, USA
-LOCATION:Las Vegas Strip Street Circuit\, Las Vegas\, USA
+SUMMARY:MTU_BASKETBALL: Michigan Tech at Northern Mich.
+DTSTART:20270108T003000Z
+DTEND:20270108T033000Z
+DTSTAMP:20261213T111408Z
+UID:sportsbot-d4b6c261c5c773d014b699caaa2e61e3@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Las Vegas Grand Prix – Race
+DESCRIPTION:Starting soon: Michigan Tech at Northern Mich.
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:F1: F1 Qatar Grand Prix – FP1
-DTSTART:20261127T133000Z
-DTEND:20261127T143000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-4222c1f886f2582fbdae51c68cd97993@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Lusail International Circuit\, L
- usail\, Qatar
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
+SUMMARY:MTU_BASKETBALL: Wayne St. (MI) at Michigan Tech
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+DTSTAMP:20261213T111408Z
+UID:sportsbot-d1e8705b60af03b44d7b76715c8b9636@github-actions
+DESCRIPTION:Watch: Michigan Tech Huskies Mens Basketball\n
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Qatar Grand Prix – FP1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Qatar Grand Prix – FP2
-DTSTART:20261127T170000Z
-DTEND:20261127T180000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-4a2940955a3fdd0c4052dc728efab187@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Lusail International Circuit\, L
- usail\, Qatar
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Qatar Grand Prix – FP2
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Qatar Grand Prix – FP3
-DTSTART:20261128T143000Z
-DTEND:20261128T153000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-6e1b73ab70dc27cdbe74c8a23297db8c@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Lusail International Circuit\, L
- usail\, Qatar
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Qatar Grand Prix – FP3
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Qatar Grand Prix – Qualifying
-DTSTART:20261128T180000Z
-DTEND:20261128T190000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-e1ef024eb354faf3d8cbc851675f8332@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Lusail International Circuit\, L
- usail\, Qatar
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Qatar Grand Prix – Qualifying
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Qatar Grand Prix – Race
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-818c8a0ac0114607993289b072613caa@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Lusail International Circuit\, L
- usail\, Qatar
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Qatar Grand Prix – Race
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Abu Dhabi Grand Prix – FP1
-DTSTART:20261204T093000Z
-DTEND:20261204T103000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-ef37cc0e40fa9bf9f97b72602ad4b902@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Yas Marina Circuit\, Abu Dhabi\,
-  UAE
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Abu Dhabi Grand Prix – FP1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Abu Dhabi Grand Prix – FP2
-DTSTART:20261204T130000Z
-DTEND:20261204T140000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-15571dd1f6d22fe5195dc2b9bcaa6f80@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Yas Marina Circuit\, Abu Dhabi\,
-  UAE
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Abu Dhabi Grand Prix – FP2
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Abu Dhabi Grand Prix – FP3
-DTSTART:20261205T103000Z
-DTEND:20261205T113000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-0eb49e519abc290fda71e2d588eeb6c5@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Yas Marina Circuit\, Abu Dhabi\,
-  UAE
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Abu Dhabi Grand Prix – FP3
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Abu Dhabi Grand Prix – Qualifying
-DTSTART:20261205T140000Z
-DTEND:20261205T150000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-33a15824646569cbe9a1857264d83f86@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Yas Marina Circuit\, Abu Dhabi\,
-  UAE
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Abu Dhabi Grand Prix – Qualifying
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:F1: F1 Abu Dhabi Grand Prix – Race
-DTSTART:20261206T130000Z
-DTEND:20261206T150000Z
-DTSTAMP:20261121T091420Z
-UID:sportsbot-f2cff21859386cf9e34f6ebe363835d3@github-actions
-DESCRIPTION:Watch: F1 2026 Season\nVenue: Yas Marina Circuit\, Abu Dhabi\,
-  UAE
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starting soon: F1 Abu Dhabi Grand Prix – Race
+DESCRIPTION:Starting soon: Wayne St. (MI) at Michigan Tech
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
