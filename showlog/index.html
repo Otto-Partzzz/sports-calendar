@@ -76,22 +76,23 @@ const eps=x=>{if(x.type!=='tv'||x.status==='want')return 0;let[S,E]=[+x.season||
  return (x.seasons||[]).filter(a=>a[0]<(S||1)).reduce((t,a)=>t+a[1],0)+E};
 const mins=x=>x.status==='want'?0:(+x.runtime||(x.type==='musical'?150:0))*(x.type==='tv'?eps(x):x.status==='done'?1:0);
 const dur=m=>{const h=Math.round(m/60);return Math.floor(h/24)+'d '+h%24+'h'};
-function totals(){const sum=t=>items.filter(x=>x.type===t).reduce((a,x)=>a+mins(x),0),seen=t=>items.filter(x=>x.type===t&&x.status!=='want');
+function totals(){const sum=t=>items.filter(x=>x.type===t).reduce((a,x)=>a+mins(x),0),seen=t=>[...new Map(items.filter(x=>x.type===t&&x.status!=='want').map(x=>[x.tmdb||x.id,x])).values()];
  const miss=items.filter(x=>x.status!=='want'&&!mins(x)).length;
  $('total').replaceChildren(el('small','TOTAL WATCH TIME'),el('h2',dur(sum('movie')+sum('tv')+sum('musical'))),
   el('small','Movies '+dur(sum('movie'))+' · '+seen('movie').length+' watched'),
   el('small','TV '+dur(sum('tv'))+' · '+seen('tv').length+' series, '+seen('tv').reduce((a,x)=>a+eps(x),0)+' eps'),
   el('small','Theater '+dur(sum('musical'))+' · '+seen('musical').length+' seen'),
   ...(miss?[el('small',miss+' entries not counted yet (missing runtime or episode info).')]:[]))}
-function search(){const t=type,i=el('input'),out=el('div');let timer,seq=0;i.placeholder='Search '+TY[t]+' on TMDB';
+function search(target,kind){const t=kind||type,i=el('input'),out=el('div');let timer,seq=0;i.placeholder='Search '+TY[t]+' on TMDB';
  i.oninput=()=>{clearTimeout(timer);const n=++seq;timer=setTimeout(async()=>{if(!i.value.trim())return out.replaceChildren();
   try{const d=await tmdb('search/'+t,{query:i.value.trim()});if(n!==seq)return;
    out.replaceChildren(...d.results.map(r=>{const x=basic(r,t),row=el('div',null,'item'),m=el('div');const who=el('small',x.released);m.append(el('strong',x.title+' '+x.year),who);
     tmdb(t+'/'+x.tmdb+(t==='movie'?'/credits':'')).then(c=>{const names=(t==='movie'?c.crew.filter(a=>a.job==='Director'):c.created_by||[]).map(a=>a.name).join(', ');if(names)who.textContent=(t==='movie'?'directed by ':'created by ')+names}).catch(()=>{});row.append(poster(x),m);
-    row.onclick=async()=>{const have=items.find(a=>a.type===t&&a.tmdb===x.tmdb);if(have)return edit(have);let full=x;try{full=await details(x)}catch(e){}edit({...full,status:fresh(),date:fresh()==='done'?today():'',tags:[]})};return row}));
+    row.onclick=async()=>{if(target){let full=x;try{full=await details(x)}catch(e){}Object.assign(target,full);save();render();return edit(target)}const have=items.find(a=>a.type===t&&a.tmdb===x.tmdb);if(have)return edit(have);let full=x;try{full=await details(x)}catch(e){}edit({...full,status:fresh(),date:fresh()==='done'?today():'',tags:[]})};return row}));
    if(!d.results.length)out.textContent='No matches.'}
   catch(e){out.textContent=e.message==='nokey'?'Add your TMDB key first (button at the bottom).':'Search failed. Check your key and connection.'}},300)};
- sheet(bar(t==='movie'?'Add a Film':'Add a Show'),i,out);i.focus()}
+ sheet(bar(target?'Find match':t==='movie'?'Add a Film':'Add a Show'),i,out);
+ if(target){i.value=target.title;sheet(bar('Find match'),i,btn(t==='movie'?'Search TV instead':'Search movies instead',()=>search(target,t==='movie'?'tv':'movie')),out);i.oninput()}i.focus()}
 let shows;
 async function theater(){const i=el('input'),out=el('div');i.placeholder='Search Broadway musicals and plays';
  const blank=()=>({type:'musical',status:fresh(),date:fresh()==='done'?today():'',tags:[],title:i.value.trim()});
@@ -128,11 +129,12 @@ function edit(x){const isNew=!x.id,manual=!x.tmdb&&!x.show,f={},t=x.type;
  x.runtime=x.runtime||(t==='musical'?150:'');field(rest,'runtime',t==='tv'?'Minutes per episode':'Runtime (minutes)','number');
  if(t==='musical'){const u=el('input'),w=el('label','Playbill photo');u.type='file';u.accept='image/*';u.onchange=async()=>{try{const b=await createImageBitmap(u.files[0]),c=el('canvas');c.width=200;c.height=200*b.height/b.width;c.getContext('2d').drawImage(b,0,0,c.width,c.height);x.photo=c.toDataURL('image/jpeg',.75);u.after(el('small','Photo added. Tap Save.'))}catch(e){u.after(el('small','Couldn’t read that photo.'))}};w.append(u);rest.append(w)}
  n.push(rest,rw);
+ if(!isNew&&manual&&t!=='musical')n.push(btn('Find on TMDB',()=>search(x)));
  if(!isNew){let armed;const del=btn('Delete',()=>{if(!armed){armed=1;del.textContent='Tap again to delete';return}items=items.filter(a=>a!==x);save();close();render()});
   if(x.status==='done')n.push(btn('Log rewatch',()=>edit({...x,id:null,date:today(),rewatch:'yes'})));n.push(del)}
  sheet(bar(st==='want'?'Watchlist':t==='musical'?'I Saw…':'I Watched…',done),...n);paint()}
 const labels=x=>[...(x.tags||[]),...(x.genres||[])];
-const shown=()=>{const q=$('q').value.toLowerCase(),g=$('tag').value;return items.filter(x=>x.type===type&&x.status===status&&x.title.toLowerCase().includes(q)&&(!g||labels(x).includes(g))).sort((a,b)=>status==='done'?(b.date||'').localeCompare(a.date||''):a.title.replace(/^(the|a|an) /i,'').localeCompare(b.title.replace(/^(the|a|an) /i,'')))};
+const shown=()=>{const q=$('q').value.toLowerCase(),g=$('tag').value;return items.filter(x=>x.type===type&&(status==='miss'?!x.tmdb:x.status===status)&&x.title.toLowerCase().includes(q)&&(!g||labels(x).includes(g))).sort((a,b)=>status==='done'?(b.date||'').localeCompare(a.date||''):a.title.replace(/^(the|a|an) /i,'').localeCompare(b.title.replace(/^(the|a|an) /i,'')))};
 const tabs=(box,o,cur,fn)=>box.replaceChildren(...o.map(([k,l])=>btn(l,()=>fn(k),k===cur?'on':'')));
 const stars=v=>'★'.repeat(Math.floor(v||0))+(v%1?'½':'');
 function row(x){const r=el('div',null,'item'),d=el('div'),m=el('small');
@@ -146,7 +148,7 @@ function render(){
  const of=items.filter(x=>x.type===type),done=of.filter(x=>x.status==='done'),p=status==='profile';
  tabs($('stats'),[['profile','Profile'],['done','Diary'],['want','Watchlist'],...(type==='tv'?[['now','Watching']]:[])],status,k=>{status=k;limit=60;render()});
  $('profile').hidden=!p;$('filters').hidden=p;
- $('counts').replaceChildren(...[['Diary',done.length+' / '+done.filter(x=>(x.date||'').startsWith(today().slice(0,4))).length+' this year','done'],['Watchlist',of.filter(x=>x.status==='want').length,'want'],['Likes',of.filter(x=>x.like==='yes').length],['Rewatches',of.filter(x=>x.rewatch==='yes').length]].map(([a,b,v])=>{const l=el('div',null,'line');l.append(el('span',a),el('span',b+(v?' ›':'')));if(v)l.onclick=()=>{status=v;render()};return l}));
+ $('counts').replaceChildren(...[['Diary',done.length+' / '+done.filter(x=>(x.date||'').startsWith(today().slice(0,4))).length+' this year','done'],['Watchlist',of.filter(x=>x.status==='want').length,'want'],['Likes',of.filter(x=>x.like==='yes').length],['Rewatches',of.filter(x=>x.rewatch==='yes').length],...(type==='musical'?[]:[['Not matched',of.filter(x=>!x.tmdb).length,'miss']])].map(([a,b,v])=>{const l=el('div',null,'line');l.append(el('span',a),el('span',b+(v?' ›':'')));if(v)l.onclick=()=>{status=v;render()};return l}));
  const g=$('tag').value,all=[...new Set(of.flatMap(labels))].sort();
  $('tag').replaceChildren(new Option('All tags',''),...all.map(a=>new Option(a,a)));$('tag').value=all.includes(g)?g:'';
  const l=p?[]:shown(),page=l.slice(0,limit),out=[];
@@ -179,14 +181,21 @@ $('file').onchange=async e=>{let added=0;
    const w=same.find(i=>i.status==='want'||(x.date&&i.status==='done'&&!i.date));
    if(w)Object.assign(w,{status:'done',date:x.date,rating:x.rating});else items.push({...x,id:uid()});added++}}
  e.target.value='';if(save())$('msg').textContent='Imported '+added+'. Tap Update info.';render()};
+const plain=v=>v.toLowerCase().replace(/&/g,'and').replace(/^(the|a|an) /,'').replace(/[^\p{L}\p{N}]/gu,'');
+async function match(x){const q={query:x.title},k=x.type==='movie'?'primary_release_year':'first_air_date_year';
+ const first=(await tmdb('search/'+x.type,x.year?{...q,[k]:x.year}:q)).results[0];if(first)return basic(first,x.type);
+ for(const t of [x.type,x.type==='movie'?'tv':'movie']){const hit=(await tmdb('search/'+t,q)).results.map(a=>basic(a,t)).find(a=>plain(a.title)===plain(x.title)&&(!x.year||Math.abs(a.year-x.year)<=1));if(hit)return hit}}
+const blank=x=>x.status==='done'&&!x.date&&!x.rating&&!x.notes&&!x.like&&!x.rewatch;
+function tidy(){const keep=new Set(),full=new Set(items.filter(x=>x.tmdb&&x.status==='done'&&!blank(x)).map(x=>x.type+x.tmdb)),before=items.length;
+ items=items.filter(x=>{if(!x.tmdb||!blank(x))return true;const k=x.type+x.tmdb;if(full.has(k)||keep.has(k))return false;keep.add(k);return true});return before-items.length}
 $('fill').onclick=async()=>{const todo=items.filter(x=>x.type!=='musical'&&(!x.tmdb||!x.runtime||(x.type==='tv'&&!x.seasons)));$('fill').disabled=true;let n=0,miss=0,why='';
  if(!localStorage.getItem('tmdb'))why='Add your TMDB key first';
  for(const x of why?[]:todo){$('fill').textContent='Updating '+(n+1)+' of '+todo.length+'…';try{if(x.tmdb){const u=await details(x);Object.assign(x,{...u,runtime:x.runtime||u.runtime});
-   if(x.check&&x.aired){const[S,E]=x.aired;if(+x.season>S||(+x.season===S&&+x.ep>=E))x.status='done';x.check=false}}else{const d=await tmdb('search/'+x.type,{query:x.title,...(x.year?{[x.type==='movie'?'primary_release_year':'first_air_date_year']:x.year}:{})});
-   if(d.results[0]){const b=basic(d.results[0],x.type),full=await details(b);Object.assign(x,{...full,title:x.title})}else miss++}}
+   if(x.check&&x.aired){const[S,E]=x.aired;if(+x.season>S||(+x.season===S&&+x.ep>=E))x.status='done';x.check=false}}else{const hit=await match(x);if(hit){const full=await details(hit);Object.assign(x,{...full,title:x.title})}else miss++}}
   catch(e){if(e.message==='404')miss++;else{$('msg').textContent=e.message==='nokey'?'Add your TMDB key first.':'Stopped on an error. Tap Update info to resume.';why=e.message==='401'?'TMDB rejected your key':'Stopped, tap to resume';break}}
   if(++n%20===0){save();render();$('msg').textContent=n+' of '+todo.length}}
- if(n===todo.length)$('msg').textContent='Done. '+miss+' not matched.';save();render();$('fill').disabled=false;
+ if(n===todo.length)$('msg').textContent='Done. '+miss+' not matched.';const gone=tidy();save();render();$('fill').disabled=false;
+ if(gone)$('msg').textContent='Removed '+gone+' duplicates.';
  $('fill').textContent=why||(todo.length?'Done: '+n+' updated, '+miss+' not matched':'Nothing needs updating')};
 $('bak').onclick=async()=>{const file=new File([JSON.stringify(items)],'showlog-backup-'+today()+'.json',{type:'application/json'});
  if(navigator.canShare?.({files:[file]}))navigator.share({files:[file]}).catch(()=>{});else{const a=el('a');a.href=URL.createObjectURL(file);a.download=file.name;a.click()}};
