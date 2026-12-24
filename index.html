@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Showlog</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1b22;--mut:#6d6a75;--acc:#a8324a;--line:#ddd8ce;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141318;--card:#1f1d25;--ink:#eeeaf2;--mut:#a29dab;--acc:#e8718a;--line:#35323d;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:auto;padding:14px}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px;min-width:0}
+input,select{width:100%}button.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.row{display:flex;gap:8px;margin:8px 0}.row>*{flex:1}
+.item{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.item div{flex:1;min-width:0}small{color:var(--mut);display:block}
+img,.ph{width:56px;height:84px;object-fit:cover;border-radius:6px;background:var(--line);flex:none}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;width:min(94vw,480px);max-height:90vh}
+dialog label{display:block;margin:8px 0;color:var(--mut);font-size:14px}
+</style></head><body><main>
+<h1 style="margin:4px 0">Showlog</h1><small id="msg"></small>
+<div class="item"><div id="total"></div></div>
+<div class="row" id="types"></div><div class="row" id="stats"></div>
+<div class="row"><input id="q" placeholder="Filter my list"><select id="tag"></select></div>
+<div class="row"><button id="add" class="on">+ Add</button><button id="pick">Pick one</button></div>
+<div id="list"></div><button id="more" hidden>Show more</button>
+<div class="row"><button id="imp">Import</button><button id="bak">Back up</button><button id="fill">Update info</button><button id="keyb">TMDB key</button></div>
+<input type="file" id="file" accept=".csv,.json" multiple hidden>
+<small>This product uses the TMDB API but is not endorsed or certified by TMDB. Broadway data: Open Broadway Dataset (compiled from IBDB, Wikipedia, Playbill and others).</small>
+<dialog id="dlg"></dialog>
+</main><script>
+const $=i=>document.getElementById(i),TY={movie:'Movies',tv:'TV',musical:'Theater'},IMG='https://image.tmdb.org/t/p/w154';
+let items=[],type='movie',status='want',limit=60;
+try{items=JSON.parse(localStorage.getItem('showlog')||'[]')}catch(e){$('msg').textContent='Couldn’t read saved data.'}
+function save(){try{localStorage.setItem('showlog',JSON.stringify(items));return true}catch(e){$('msg').textContent='Not saved: storage is full or blocked.';return false}}
+const el=(t,text,c)=>{const e=document.createElement(t);if(text!=null)e.textContent=text;if(c)e.className=c;return e};
+const btn=(text,fn,c)=>{const b=el('button',text,c);b.onclick=fn;return b};
+const poster=x=>{if(x.photo){const i=el('img');i.src=x.photo;i.alt='';return i}if(!x.poster)return el('span',null,'ph');const i=el('img');i.src=IMG+x.poster;i.loading='lazy';i.alt='';return i};
+const today=()=>new Date().toLocaleDateString('en-CA');
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const name=x=>x.title+(x.year?' ('+x.year+')':'');
+function open(...nodes){const d=$('dlg');d.replaceChildren(...nodes);if(!d.open)d.showModal()}
+const close=()=>$('dlg').close();
+function setKey(){const i=el('input');i.value=localStorage.getItem('tmdb')||'';i.placeholder='API key or read access token';
+ open(el('h3','TMDB key'),el('small','Find it at themoviedb.org → Settings → API. It stays on this phone.'),i,btn('Save',()=>{localStorage.setItem('tmdb',i.value.trim());close()},'on'),btn('Cancel',close))}
+async function tmdb(path,params={}){const k=localStorage.getItem('tmdb');if(!k)throw Error('nokey');const u=new URL('https://api.themoviedb.org/3/'+path),h={};
+ Object.entries(params).forEach(([a,b])=>u.searchParams.set(a,b));
+ if(k.length>40)h.Authorization='Bearer '+k;else u.searchParams.set('api_key',k);
+ const r=await fetch(u,{headers:h});if(!r.ok)throw Error(r.status);return r.json()}
+const basic=(r,t)=>({type:t,tmdb:r.id,title:r.title||r.name,year:(r.release_date||r.first_air_date||'').slice(0,4),released:r.release_date||r.first_air_date||'',poster:r.poster_path||''});
+async function details(x){const d=await tmdb(x.type+'/'+x.tmdb,{append_to_response:'credits'});
+ return {...x,genres:d.genres.map(g=>g.name),director:(x.type==='movie'?d.credits.crew.filter(c=>c.job==='Director'):d.created_by||[]).map(c=>c.name).join(', '),cast:d.credits.cast.slice(0,5).map(c=>c.name).join(', '),runtime:d.runtime||d.episode_run_time?.[0]||d.last_episode_to_air?.runtime||0,
+  ...(x.type==='tv'?{seasons:d.seasons.filter(a=>a.season_number>0).map(a=>[a.season_number,a.episode_count]),aired:d.last_episode_to_air?[d.last_episode_to_air.season_number,d.last_episode_to_air.episode_number]:null}:{})}}
+const eps=x=>{if(x.type!=='tv'||x.status==='want')return 0;let[S,E]=[+x.season||0,+x.ep||0];
+ if(x.status==='done'&&!S){if(!x.aired)return 0;[S,E]=x.aired}
+ return (x.seasons||[]).filter(a=>a[0]<(S||1)).reduce((t,a)=>t+a[1],0)+E};
+const mins=x=>x.status==='want'?0:(+x.runtime||(x.type==='musical'?150:0))*(x.type==='tv'?eps(x):x.status==='done'?1:0);
+const dur=m=>{const h=Math.round(m/60);return Math.floor(h/24)+'d '+h%24+'h'};
+function totals(){const sum=t=>items.filter(x=>x.type===t).reduce((a,x)=>a+mins(x),0),seen=t=>items.filter(x=>x.type===t&&x.status!=='want');
+ const miss=items.filter(x=>x.status!=='want'&&!mins(x)).length;
+ $('total').replaceChildren(el('small','TOTAL WATCH TIME'),el('h2',dur(sum('movie')+sum('tv')+sum('musical'))),
+  el('small','Movies '+dur(sum('movie'))+' · '+seen('movie').length+' watched'),
+  el('small','TV '+dur(sum('tv'))+' · '+seen('tv').length+' series, '+seen('tv').reduce((a,x)=>a+eps(x),0)+' eps'),
+  el('small','Theater '+dur(sum('musical'))+' · '+seen('musical').length+' seen'),
+  ...(miss?[el('small',miss+' entries not counted yet (missing runtime or episode info).')]:[]))}
+function search(){const t=type,i=el('input'),out=el('div');let timer,seq=0;i.placeholder='Search '+TY[t]+' on TMDB';
+ i.oninput=()=>{clearTimeout(timer);const n=++seq;timer=setTimeout(async()=>{if(!i.value.trim())return out.replaceChildren();
+  try{const d=await tmdb('search/'+t,{query:i.value.trim()});if(n!==seq)return;
+   out.replaceChildren(...d.results.map(r=>{const x=basic(r,t),row=el('div',null,'item'),m=el('div');m.append(el('strong',name(x)),el('small',[x.released,(r.overview||'').slice(0,90)].filter(Boolean).join(' · ')));row.append(poster(x),m);
+    row.onclick=async()=>{const have=items.find(a=>a.type===t&&a.tmdb===x.tmdb);if(have)return edit(have);let full=x;try{full=await details(x)}catch(e){}edit({...full,status,date:status==='done'?today():'',tags:[]})};return row}));
+   if(!d.results.length)out.textContent='No matches.'}
+  catch(e){out.textContent=e.message==='nokey'?'Add your TMDB key first (button at the bottom).':'Search failed. Check your key and connection.'}},300)};
+ open(el('h3','Add'),i,out,btn('Close',close));i.focus()}
+let shows;
+async function theater(){const i=el('input'),out=el('div');i.placeholder='Search Broadway musicals and plays';
+ const blank=()=>({type:'musical',status,date:status==='done'?today():'',tags:[],title:i.value.trim()});
+ open(el('h3','Add'),i,out,btn('Enter manually',()=>edit(blank())),btn('Close',close));i.focus();
+ try{if(!shows){const r=await fetch('shows.json');if(!r.ok)throw 0;shows=await r.json()}}catch(e){out.textContent='Couldn’t load shows.json. Check it’s uploaded next to index.html.';return}
+ const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+ i.oninput=()=>{const q=norm(i.value);out.replaceChildren();if(q.length<2)return;
+  const hits=shows.filter(s=>norm(s[1]).includes(q)).slice(0,30);
+  out.replaceChildren(...hits.map(([id,title,kind,opened,venue,cast,revival])=>{const row=el('div',null,'item'),m=el('div');m.append(el('strong',title),el('small',[opened,venue,kind,revival?'revival':''].filter(Boolean).join(' · ')));row.append(m);
+   row.onclick=()=>edit(items.find(a=>a.show===id)||{...blank(),show:id,title,year:opened.slice(0,4),released:opened,venue,cast});return row}));
+  if(!hits.length)out.textContent='No matches. Use Enter manually.'};i.oninput()}
+function edit(x){const isNew=!x.id,manual=!x.tmdb&&!x.show,f={},n=[el('h3',manual?(isNew?'Add':'Edit'):name(x))];
+ if(x.type==='musical'){const u=el('input'),w=el('label','Playbill photo');u.type='file';u.accept='image/*';u.onchange=async()=>{try{const b=await createImageBitmap(u.files[0]),c=el('canvas');c.width=200;c.height=200*b.height/b.width;c.getContext('2d').drawImage(b,0,0,c.width,c.height);x.photo=c.toDataURL('image/jpeg',.75);u.after(el('small','Photo added. Tap Save.'))}catch(e){u.after(el('small','Couldn’t read that photo.'))}};w.append(u);n.push(w)}
+ if(!manual)n.push(poster(x),el('small',[x.released,x.director,x.cast,(x.genres||[]).join(', ')].filter(Boolean).join(' · ')));
+ const field=(k,label,t,opts)=>{const w=el('label',label),i=el(opts?'select':'input');if(opts)opts.forEach(([v,l])=>i.add(new Option(l,v)));else i.type=t||'text';i.value=k==='tags'?(x.tags||[]).join(', '):x[k]??'';w.append(i);n.push(w);f[k]=i};
+ if(manual){field('title','Title');field('year','Year','number')}
+ field('status','List','',[['want','Want to see'],...(x.type!=='movie'&&x.type!=='musical'?[['now','Watching']]:[]),['done','Seen']]);
+ field('rating','My rating','',[['','None'],...[...Array(10)].map((_,i)=>[(10-i)/2,'★ '+(10-i)/2])]);
+ field('tags','Filter tags (comma separated)');field('notes','Notes');field('date','Date seen','date');
+ if(x.type==='tv'){field('season','Season','number');field('ep','Episode','number')}
+ if(x.type==='musical')field('venue','Theater');
+ x.runtime=x.runtime||(x.type==='musical'?150:'');field('runtime',x.type==='tv'?'Minutes per episode':'Runtime (minutes)','number');
+ n.push(btn('Save',()=>{if(f.title&&!f.title.value.trim())return f.title.focus();for(const k in f)x[k]=f[k].value.trim();x.tags=x.tags.split(',').map(s=>s.trim()).filter(Boolean);if(isNew){x.id=uid();items.push(x)}status=x.status;save();close();render()},'on'),btn('Cancel',close));
+ if(!isNew){let armed;const del=btn('Delete',()=>{if(!armed){armed=1;del.textContent='Tap again';return}items=items.filter(a=>a!==x);save();close();render()});n.push(del);
+  if(x.status==='done')n.push(btn('Log rewatch',()=>edit({...x,id:null,date:today()})))}
+ open(...n)}
+const labels=x=>[...(x.tags||[]),...(x.genres||[])];
+const shown=()=>{const q=$('q').value.toLowerCase(),g=$('tag').value;return items.filter(x=>x.type===type&&x.status===status&&x.title.toLowerCase().includes(q)&&(!g||labels(x).includes(g))).sort((a,b)=>status==='done'?(b.date||'').localeCompare(a.date||''):a.title.replace(/^(the|a|an) /i,'').localeCompare(b.title.replace(/^(the|a|an) /i,'')))};
+const tabs=(box,o,cur,fn)=>box.replaceChildren(...o.map(([k,l])=>btn(l,()=>fn(k),k===cur?'on':'')));
+function render(){
+ totals();
+ tabs($('types'),Object.entries(TY),type,k=>{type=k;limit=60;$('tag').value='';if(k!=='tv'&&status==='now')status='want';render()});
+ const c=s=>items.filter(x=>x.type===type&&x.status===s).length,st=[['want','Want '+c('want')],['done','Seen '+c('done')]];if(type==='tv')st.splice(1,0,['now','Watching '+c('now')]);
+ tabs($('stats'),st,status,k=>{status=k;limit=60;render()});
+ const g=$('tag').value,all=[...new Set(items.filter(x=>x.type===type).flatMap(labels))].sort();
+ $('tag').replaceChildren(new Option('All tags',''),...all.map(a=>new Option(a,a)));$('tag').value=all.includes(g)?g:'';
+ const l=shown();
+ $('list').replaceChildren(...l.slice(0,limit).map(x=>{const r=el('div',null,'item'),d=el('div');d.append(el('strong',name(x)),el('small',[x.rating?'★ '+x.rating:'',x.date,x.venue,x.status==='now'?'S'+(x.season||1)+' E'+(x.ep||0):'',labels(x).join(', '),x.notes].filter(Boolean).join(' · ')));
+  d.onclick=()=>edit(x);r.append(poster(x),d);if(x.status==='now')r.append(btn('+1 ep',()=>{x.season=x.season||1;x.ep=(+x.ep||0)+1;save();render()}));return r}));
+ $('more').hidden=l.length<=limit}
+function csv(t){const rows=[[]];let v='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){v+='"';i++}else q=false}else v+=c}else if(c==='"')q=true;else if(c===','){rows.at(-1).push(v);v=''}else if(c==='\n'){rows.at(-1).push(v.replace(/\r$/,''));v='';rows.push([])}else v+=c}rows.at(-1).push(v);return rows}
+$('file').onchange=async e=>{let added=0;const key=(t,y)=>(t.replace(/^(the|a|an) /i,'')+'|'+(y||'')).toLowerCase();
+ for(const file of e.target.files){const text=(await file.text()).replace(/^\uFEFF/,'');
+  if(/\.json$/i.test(file.name)){const have=new Set(items.map(x=>x.id));for(const x of JSON.parse(text))if(!have.has(x.id)){items.push(x);added++}continue}
+  const [head,...rows]=csv(text),h=head.map(s=>s.trim().toLowerCase()),todo=h.includes('content');if(!todo&&!h.includes('name'))continue;
+  for(const r of rows){const get=k=>(r[h.indexOf(k)]||'').trim();let x;
+   if(todo){if(get('type')&&get('type')!=='task')continue;let s=get('content');const tags=[...s.matchAll(/@([^\s@]+)/g)].map(m=>m[1]);s=s.replace(/@[^\s@]+/g,'').trim();const m=s.match(/^(.*)\((\d{4})\)$/);x={title:(m?m[1]:s).trim(),year:m?m[2]:'',tags,status:'want'}}
+   else x={title:get('name'),year:get('year'),tags:[],status:/watchlist/i.test(file.name)?'want':'done',date:get('watched date'),rating:get('rating')};
+   if(!x.title)continue;x.type='movie';
+   const same=items.filter(i=>i.type==='movie'&&key(i.title,i.year)===key(x.title,x.year));
+   if(x.status==='want'?same.length:same.some(i=>i.status==='done'&&(!x.date||i.date===x.date)))continue;
+   const w=same.find(i=>i.status==='want'||(x.date&&i.status==='done'&&!i.date));
+   if(w)Object.assign(w,{status:'done',date:x.date,rating:x.rating});else items.push({...x,id:uid()});added++}}
+ e.target.value='';if(save())$('msg').textContent='Imported '+added+'. Tap Update info.';render()};
+$('fill').onclick=async()=>{const todo=items.filter(x=>x.type!=='musical'&&(!x.tmdb||!x.runtime||(x.type==='tv'&&!x.seasons)));$('fill').disabled=true;let n=0,miss=0;
+ for(const x of todo){try{if(x.tmdb){const u=await details(x);Object.assign(x,{...u,runtime:x.runtime||u.runtime})}else{const d=await tmdb('search/'+x.type,{query:x.title,...(x.year?{[x.type==='movie'?'primary_release_year':'first_air_date_year']:x.year}:{})});
+   if(d.results[0]){const b=basic(d.results[0],x.type),full=await details(b);Object.assign(x,{...full,title:x.title})}else miss++}}
+  catch(e){$('msg').textContent=e.message==='nokey'?'Add your TMDB key first.':'Stopped on an error. Tap Update info to resume.';break}
+  if(++n%20===0){save();render();$('msg').textContent=n+' of '+todo.length}}
+ if(n===todo.length)$('msg').textContent='Done. '+miss+' not matched.';save();render();$('fill').disabled=false};
+$('bak').onclick=async()=>{const file=new File([JSON.stringify(items)],'showlog-backup-'+today()+'.json',{type:'application/json'});
+ if(navigator.canShare?.({files:[file]}))navigator.share({files:[file]}).catch(()=>{});else{const a=el('a');a.href=URL.createObjectURL(file);a.download=file.name;a.click()}};
+$('q').oninput=$('tag').onchange=()=>{limit=60;render()};
+$('more').onclick=()=>{limit+=60;render()};
+$('add').onclick=()=>type==='musical'?theater():search();
+$('pick').onclick=()=>{const l=shown();if(!l.length)return;const x=l[Math.random()*l.length|0];open(el('h2',name(x)),poster(x),el('small',labels(x).join(', ')),btn('Close',close))};
+$('imp').onclick=()=>$('file').click();$('keyb').onclick=setKey;
+render();
+</script></body></html>
