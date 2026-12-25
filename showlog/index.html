@@ -33,6 +33,8 @@ dialog label{display:block;margin:8px 0;color:var(--mut);font-size:14px}
 .star.full{color:var(--acc)}.star.half{background:linear-gradient(90deg,var(--acc) 50%,var(--line) 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .heart{background:none;border:0;font-size:38px;color:var(--line)}.heart.yes{color:#f08a4b}
 textarea{width:100%;min-height:150px;font:inherit;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0}
+summary.month{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding:10px 14px;margin-top:2px}
+summary::-webkit-details-marker{display:none}summary.month::after{content:'▸'}details[open]>summary.month::after{content:'▾'}
 </style></head><body><main>
 <h1>Showlog</h1><small id="msg"></small>
 <div class="row seg" id="types"></div><div class="row seg" id="stats"></div>
@@ -45,7 +47,7 @@ textarea{width:100%;min-height:150px;font:inherit;color:var(--ink);background:no
 <div id="list"></div><button id="more" hidden>Show more</button>
 <input type="file" id="file" accept=".csv,.json" multiple hidden>
 <dialog id="dlg"></dialog>
-</main><nav><button id="home">Profile</button><button id="add">+</button><button id="pick">Pick one</button></nav><script>
+</main><nav><button id="home">Profile</button><button id="fol">Following</button><button id="add">+</button><button id="pick">Pick one</button></nav><script>
 const $=i=>document.getElementById(i),TY={movie:'Movies',tv:'TV',musical:'Theater'},IMG='https://image.tmdb.org/t/p/w154';
 let items=[],type='movie',status='profile',limit=60;
 try{items=JSON.parse(localStorage.getItem('showlog')||'[]')}catch(e){$('msg').textContent='Couldn’t read saved data.'}
@@ -133,8 +135,10 @@ function edit(x){const isNew=!x.id,manual=!x.tmdb&&!x.show,f={},t=x.type;
  if(!isNew){let armed;const del=btn('Delete',()=>{if(!armed){armed=1;del.textContent='Tap again to delete';return}items=items.filter(a=>a!==x);save();close();render()});
   if(x.status==='done')n.push(btn('Log rewatch',()=>edit({...x,id:null,date:today(),rewatch:'yes'})));n.push(del)}
  sheet(bar(st==='want'?'Watchlist':t==='musical'?'I Saw…':'I Watched…',done),...n);paint()}
+const sortKey=x=>x.title.normalize('NFD').replace(/\p{M}/gu,'').replace(/^[^\p{L}\p{N}]+/u,'').replace(/^(the|a|an) /i,'');
+const closed=new Set();
 const labels=x=>[...(x.tags||[]),...(x.genres||[])];
-const shown=()=>{const q=$('q').value.toLowerCase(),g=$('tag').value;return items.filter(x=>x.type===type&&(status==='miss'?!x.tmdb:x.status===status)&&x.title.toLowerCase().includes(q)&&(!g||labels(x).includes(g))).sort((a,b)=>status==='done'?(b.date||'').localeCompare(a.date||''):a.title.replace(/^(the|a|an) /i,'').localeCompare(b.title.replace(/^(the|a|an) /i,'')))};
+const shown=()=>{const q=$('q').value.toLowerCase(),g=$('tag').value;return items.filter(x=>x.type===type&&(status==='miss'?!x.tmdb:x.status===status)&&x.title.toLowerCase().includes(q)&&(!g||labels(x).includes(g))).sort((a,b)=>status==='done'?(b.date||'').localeCompare(a.date||''):sortKey(a).localeCompare(sortKey(b)))};
 const tabs=(box,o,cur,fn)=>box.replaceChildren(...o.map(([k,l])=>btn(l,()=>fn(k),k===cur?'on':'')));
 const stars=v=>'★'.repeat(Math.floor(v||0))+(v%1?'½':'');
 function row(x){const r=el('div',null,'item'),d=el('div'),m=el('small');
@@ -151,11 +155,13 @@ function render(){
  $('counts').replaceChildren(...[['Diary',done.length+' / '+done.filter(x=>(x.date||'').startsWith(today().slice(0,4))).length+' this year','done'],['Watchlist',of.filter(x=>x.status==='want').length,'want'],['Likes',of.filter(x=>x.like==='yes').length],['Rewatches',of.filter(x=>x.rewatch==='yes').length],...(type==='musical'?[]:[['Not matched',of.filter(x=>!x.tmdb).length,'miss']])].map(([a,b,v])=>{const l=el('div',null,'line');l.append(el('span',a),el('span',b+(v?' ›':'')));if(v)l.onclick=()=>{status=v;render()};return l}));
  const g=$('tag').value,all=[...new Set(of.flatMap(labels))].sort();
  $('tag').replaceChildren(new Option('All tags',''),...all.map(a=>new Option(a,a)));$('tag').value=all.includes(g)?g:'';
- const l=p?[]:shown(),page=l.slice(0,limit),out=[];
- if(status==='want'){const grid=el('div',null,'grid');grid.append(...page.map(x=>{const c=el('div');c.append(x.poster||x.photo?poster(x):el('span',name(x)));c.onclick=()=>edit(x);return c}));out.push(grid)}
+ const l=p?[]:shown(),page=status==='want'?l:l.slice(0,limit),out=[];
+ if(status==='want'){const groups=new Map();for(const x of page){const c=sortKey(x).charAt(0).toUpperCase(),k=/[A-Z]/.test(c)?c:'#';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)}
+  for(const[k,g]of[...groups].sort((a,b)=>a[0].localeCompare(b[0]))){const d=el('details'),id=type+k;d.open=!closed.has(id);
+   const h=el('summary',k+' · '+g.length,'month');h.onclick=()=>{d.open?closed.add(id):closed.delete(id)};d.append(h,...g.map(row));out.push(d)}}
  else{let last;for(const x of page){if(status==='done'){const m=x.date?new Date(x.date+'T12:00').toLocaleDateString('en-US',{month:'long',year:'numeric'}):'No date';if(m!==last)out.push(el('div',last=m,'month'))}out.push(row(x))}}
  if(!p&&!l.length)out.push(el('p','Nothing here yet. Tap + to add.'));
- $('list').replaceChildren(...out);$('more').hidden=l.length<=limit}
+ $('list').replaceChildren(...out);$('more').hidden=page.length>=l.length}
 function csv(t){const rows=[[]];let v='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){v+='"';i++}else q=false}else v+=c}else if(c==='"')q=true;else if(c===','){rows.at(-1).push(v);v=''}else if(c==='\n'){rows.at(-1).push(v.replace(/\r$/,''));v='';rows.push([])}else v+=c}rows.at(-1).push(v);return rows}
 $('file').onchange=async e=>{let added=0;
  try{localStorage.setItem('showlog-undo',JSON.stringify(items))}catch(err){$('msg').textContent='Not enough space to keep an undo copy. Import cancelled.';e.target.value='';return}const key=(t,y)=>(t.replace(/^(the|a|an) /i,'')+'|'+(y||'')).toLowerCase();
@@ -202,6 +208,29 @@ $('bak').onclick=async()=>{const file=new File([JSON.stringify(items)],'showlog-
 const arm=(id,label,fn)=>{let t;$(id).onclick=()=>{if(!t){$(id).textContent='Tap again to confirm';t=setTimeout(()=>{t=0;$(id).textContent=label},4000);return}clearTimeout(t);t=0;$(id).textContent=label;fn();window.scrollTo(0,0)}};
 arm('undo','Undo last import',()=>{const u=localStorage.getItem('showlog-undo');if(!u){$('msg').textContent='No import to undo.';return}items=JSON.parse(u);if(save()){localStorage.removeItem('showlog-undo');$('msg').textContent='Import undone.'}render()});
 arm('wipe','Erase library',()=>{localStorage.setItem('showlog-undo',JSON.stringify(items));items=[];save();$('msg').textContent='Library erased. Undo last import brings it back.';render()});
+const cfg=()=>{try{return JSON.parse(localStorage.getItem('gh'))||{}}catch(e){return{}}};
+async function gh(body){const c=cfg(),r=await fetch('https://api.github.com/repos/'+c.repo+'/contents/'+c.path.split('/').map(encodeURIComponent).join('/'),{method:body?'PUT':'GET',cache:'no-store',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'},body:body&&JSON.stringify(body)});
+ if(!r.ok)throw Error(r.status);return r.json()}
+const b64=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t))),unb64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+function ghSetup(){const c=cfg(),f={},n=[];
+ for(const[k,l,v]of[['repo','Private repo (username/repo)',''],['path','Path to follows.json','follows.json'],['token','GitHub token','']]){const w=el('label',l),i=el('input');i.value=c[k]||v;i.autocapitalize='off';i.autocomplete='off';i.spellcheck=false;if(k==='token')i.type='password';w.append(i);n.push(w);f[k]=i}
+ sheet(bar('Connect GitHub',()=>{localStorage.setItem('gh',JSON.stringify({repo:f.repo.value.trim(),path:f.path.value.trim().replace(/^\//,''),token:f.token.value.trim()}));following()}),...n)}
+async function following(){if(!cfg().token)return ghSetup();
+ const msg=el('small','Loading…'),body=el('div');let data,sha,busy=false;
+ sheet(bar('Following'),msg,body,btn('GitHub settings',ghSetup));
+ const fail=e=>msg.textContent={401:'GitHub rejected the token.',403:'The token isn’t allowed to do that. It needs Contents: Read and write.',404:'File not found. Check the repo, path and token access.',409:'The file changed elsewhere. Close and reopen this tab.'}[e.message]||'Couldn’t reach GitHub or read the file.';
+ try{const file=await gh();sha=file.sha;data=JSON.parse(unb64(file.content))}catch(e){return fail(e)}
+ msg.textContent='';
+ async function commit(next){if(busy)return;busy=true;msg.textContent='Saving…';try{const res=await gh({message:'Update follows',sha,content:b64(JSON.stringify(next,null,2)+'\n')});sha=res.content.sha;data=next;msg.textContent='Saved';draw()}catch(e){fail(e)}busy=false}
+ const section=(key,title,kind)=>{const box=el('div'),i=el('input'),out=el('div'),list=data[key]||[];let timer,seq=0;i.placeholder='Search to follow';
+  box.append(el('h3',title),i,out,...list.map(name=>{const row=el('div',null,'line');row.append(el('span',name),btn('Unfollow',()=>commit({...data,[key]:list.filter(a=>a!==name)})));return row}));
+  i.oninput=()=>{clearTimeout(timer);const n=++seq;timer=setTimeout(async()=>{if(!i.value.trim())return out.replaceChildren();
+   try{const d=await tmdb('search/'+kind,{query:i.value.trim()});if(n!==seq)return;
+    out.replaceChildren(...d.results.slice(0,6).map(a=>{const row=el('div',null,'line');row.append(el('span',a.name+(a.known_for_department?' · '+a.known_for_department:a.origin_country?' · '+a.origin_country:'')),btn(list.includes(a.name)?'Following':'Follow',()=>{if(!list.includes(a.name))commit({...data,[key]:[...list,a.name]})}));return row}));
+    if(!d.results.length)out.textContent='No matches.'}catch(e){out.textContent='Search failed. Check your TMDB key.'}},300)};
+  return box};
+ const draw=()=>body.replaceChildren(section('people','People','person'),section('companies','Studios','company'));draw()}
+$('fol').onclick=following;
 $('q').oninput=$('tag').onchange=()=>{limit=60;render()};
 $('more').onclick=()=>{limit+=60;render()};
 $('add').onclick=()=>type==='musical'?theater():search();
